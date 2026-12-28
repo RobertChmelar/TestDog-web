@@ -39,6 +39,12 @@ nové položky z Google Trends / napovídače a doplní je nahoru.
 
 ## Fronta PLEMEN (odshora, dle popularity v ČR)
 Plemena už zpracovaná v tabulce slovníku jsou v done.md – ta přeskoč.
+(Doplněno 2026-12-28, původní fronta došla – populární plemena v ČR bez vlastní stránky.)
+001. Hovawart
+002. Kontinentální trpasličí španěl (papillon)
+003. Novofundlanďan
+004. Anglický buldok
+005. Výmarský ohař
 01. Belgický ovčák malinois
 02. Cane corso
 03. Československý vlčák

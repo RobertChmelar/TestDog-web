@@ -63,3 +63,5 @@ Cane corso — /slovnik/cane-corso/ + /en/dictionary/cane-corso/ (11 jazyků, s 
 Šeltie / shetlandský ovčák (Shetland Sheepdog) — /slovnik/seltie/ + /en/dictionary/shetland-sheepdog/ (11 jazyků, s fotkou) — 2026-11-30
 - Jak vybrat jméno pro psa — /blog/jak-vybrat-jmeno-pro-psa/ + /en/blog/how-to-choose-a-dog-name/ (11 jazyků) — 2026-12-11
 West highland white teriér / westík (West Highland White Terrier) — /slovnik/west-highland-white-terier/ + /en/dictionary/west-highland-white-terrier/ (11 jazyků, s fotkou) — 2026-12-11
+- Pes pro seniory: vhodná plemena a péče — /blog/pes-pro-seniory/ + /en/blog/best-dogs-for-seniors/ (11 jazyků) — 2026-12-28
+Hovawart — /slovnik/hovawart/ + /en/dictionary/hovawart/ (11 jazyků, s fotkou) — 2026-12-28
