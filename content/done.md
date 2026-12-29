@@ -65,3 +65,5 @@ Cane corso — /slovnik/cane-corso/ + /en/dictionary/cane-corso/ (11 jazyků, s 
 West highland white teriér / westík (West Highland White Terrier) — /slovnik/west-highland-white-terier/ + /en/dictionary/west-highland-white-terrier/ (11 jazyků, s fotkou) — 2026-12-11
 - Pes pro seniory: vhodná plemena a péče — /blog/pes-pro-seniory/ + /en/blog/best-dogs-for-seniors/ (11 jazyků) — 2026-12-28
 Hovawart — /slovnik/hovawart/ + /en/dictionary/hovawart/ (11 jazyků, s fotkou) — 2026-12-28
+- Nejchytřejší plemena psů (a co to obnáší) — /blog/nejchytrejsi-plemena-psu/ + /en/blog/smartest-dog-breeds/ (11 jazyků) — 2026-12-28
+Papillon / kontinentální trpasličí španěl (Papillon) — /slovnik/papillon/ + /en/dictionary/papillon/ (11 jazyků, s fotkou) — 2026-12-28
